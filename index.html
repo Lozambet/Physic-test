@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it" theme="dark">
+    <head>
+        <meta charset="UTF-8">
+        <title></title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="roots.css">
+        <link rel="stylesheet" href="pre-built/template.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="top-bar" class="card">
+            <div id="theme-switch">
+                <span data-lucide="moon" id="moon-icon"></span>
+                <span data-lucide="sun" id="sun-icon"></span>
+            </div>
+            <h2 id="titolo">Lancio del Proiettile</h2>
+        </div>
+        <div class="card" id="body">
+            <div>
+                <input type="range" value="40" id="speed-range">
+                <span>V =</span>
+                <span id="speed-count">40</span>
+                <span>px/s</span>
+            </div>
+            <div>
+                <input type="range" min="0" max="90" value="45" id="angle-range">
+                <span>Angle =</span>
+                <span id="angle-count">45</span>
+                <span>°</span>
+            </div>
+            <button>Launch</button>
+            <scene>
+                <svg id="arrow">
+                    <line id="segment" x1="25" y1="125" x2="50" y2="100" stroke-width="4" stroke-linecap="round"></line>
+                </svg>
+            </scene>
+        </div>
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="pre-built/theme-switch.js"></script>
+    <script src="script.js"></script>
+</html>

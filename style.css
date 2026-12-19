@@ -1,0 +1,19 @@
+#body{
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+scene{
+    display: flex;
+    height: 200px;
+    width: 100%;
+    background-color: aquamarine;
+    margin-top: auto;
+}
+#arrow{
+    height: 150px;
+    box-sizing: border-box;
+    margin: 10px;
+    margin-top: auto;
+    background-color: black;
+}

@@ -1,0 +1,62 @@
+html[theme='dark']{
+    --fg-color: white;
+    --bg-color: #1E1E1E;
+}
+html[theme='light']{
+    --bg-color: whitesmoke;
+    --fg-color: black;
+}
+body{
+    background-color: var(--bg-color);
+    font-family: var(--font);
+    color: var(--fg-color);
+}
+#theme-switch{
+    padding: 8px;
+    border-radius: 10px;
+    display: inline-flex;
+}
+#theme-switch:hover{
+    background-color: color-mix(in srgb, var(--bg-color, #ffffff) 50%, rgba(128, 128, 128, 0.5));
+    transition: ease-out .3s;
+}
+#theme-switch:active >*{
+    scale: .9;
+    transition: .3s ease-in;
+}
+html[theme='light'] #moon-icon{
+    display: none;
+}
+html[theme='dark'] #sun-icon{
+    display: none;
+}
+#top-bar{
+    display: grid;
+    margin-bottom: 16px;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+filter: invert(.1);
+
+}
+.card{
+    border-radius: 16px;
+    box-shadow: inset 0px 0px 15px color-mix(in srgb, var(--bg-color, #ffffff) 30%, rgba(128, 128, 128, 0.5));
+    background-color: color-mix(in srgb, var(--bg-color, #ffffff) 70%, rgba(128, 128, 128, 0.5));
+    padding: 8px 12px;
+}
+#top-bar #theme-switch{
+    justify-self: left;
+    grid-column: 1;
+}
+#top-bar h2{
+    grid-column: 2;
+    justify-self: center;
+    white-space: nowrap;
+}
+body>*{
+    user-select: none;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease
+}
+h1,h2,h3,h4,h5,h6,p,i{
+    margin: 0px;
+}
