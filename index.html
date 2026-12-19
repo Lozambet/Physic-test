@@ -20,9 +20,9 @@
         </div>
         <div class="card" id="body">
             <div>
-                <input type="range" value="40" id="speed-range">
+                <input type="range" value="100" id="speed-range" min="0" max="250">
                 <span>V =</span>
-                <span id="speed-count">40</span>
+                <span id="speed-count">100</span>
                 <span>px/s</span>
             </div>
             <div>
@@ -31,10 +31,13 @@
                 <span id="angle-count">45</span>
                 <span>°</span>
             </div>
-            <button>Launch</button>
+            <button id="launch_btn">Launch</button>
             <scene>
                 <svg id="arrow">
-                    <line id="segment" x1="25" y1="125" x2="50" y2="100" stroke-width="4" stroke-linecap="round"></line>
+                    <line id="main-segment" x1="25" y1="125" x2="50" y2="100" stroke-width="4" stroke="inherit" stroke-linecap="round"></line>
+                    <circle id="circle" cx="25" cy="125" r="5"></circle>
+                    <line id="y-segment" x1="10" y1="125" x2="10" y2="74" stroke-width="3" stroke='inherit' stroke-linecap="round"></line>
+                    <line id="x-segment" x1="25" y1="140" x2="69" y2="140" stroke-width="3" stroke='inherit' stroke-linecap="round"></line>
                 </svg>
             </scene>
         </div>
