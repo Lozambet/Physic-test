@@ -5,18 +5,52 @@
 }
 scene{
     display: flex;
-    height: 200px;
+    height: fit-content;
     width: 100%;
     background-color: aquamarine;
     margin-top: auto;
 }
 #arrow{
     height: 150px;
+    flex-grow: 1;
     box-sizing: border-box;
     margin: 10px;
-    margin-top: auto;
-}
-scene svg{
     outline: 1px solid red;
-    width: 100%;
+}
+button{
+    border: none;
+    outline: none;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    font-family: inherit;
+    /* aspect-ratio: 16/9; */
+    width: fit-content;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 15px;
+    background-color: inherit;
+    color: inherit;
+    filter: invert(.2);
+    box-shadow: inset 0px 0px 8px color-mix(in srgb, var(--fg-color) 50%, #ffffff00);
+}
+#console{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    align-items: center;
+    width: fit-content;
+}
+#slider {
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 8px;
+}
+#launch_btn{
+    grid-column: 2;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-left: auto;
 }
