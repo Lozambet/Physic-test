@@ -14,6 +14,8 @@ const roots =  getComputedStyle(document.documentElement)
 
 const main_segment = document.getElementById('main-segment')
 const x_segment = document.getElementById('x-segment')
+const x_segment_topper = document.getElementById('x-segment-topper')
+const x_segment_bottomer = document.getElementById('x-segment-bottomer')
 const y_segment = document.getElementById('y-segment')
 const arrow = document.getElementById('arrow')
 
