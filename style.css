@@ -42,10 +42,12 @@ button{
 }
 #slider {
     grid-column: 1;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     flex-direction: column;
     gap: 16px;
     margin: 8px;
+    background-color: aquamarine;
 }
 #launch_btn{
     grid-column: 2;
@@ -53,4 +55,13 @@ button{
     gap: 8px;
     align-items: center;
     margin-left: auto;
+}
+.etiquette{
+    background-color: rebeccapurple;
+    grid-column: 2;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+.etiquette>*{
 }
