@@ -44,7 +44,6 @@ button{
     grid-column: 1;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    flex-direction: column;
     gap: 16px;
     margin: 8px;
     background-color: aquamarine;
@@ -57,11 +56,14 @@ button{
     margin-left: auto;
 }
 .etiquette{
+    gap: 8px;
     background-color: rebeccapurple;
     grid-column: 2;
     display: flex;
     flex-wrap: nowrap;
-    justify-content: space-between;
+    /* justify-content: space-between; */
 }
 .etiquette>*{
+    white-space: nowrap;
+    text-align: right;
 }

@@ -22,10 +22,14 @@ const gap = Number(15)
 
 let lastT=0
 
+function rad(deg){
+    return Math.PI/180*deg
+}
+
 function disegna_freccia(){
     arrow.setAttribute('stroke', roots.getPropertyValue('--fg-color'))
-    const x = Number(main_segment.getAttribute('x1')) + (Number(speed_range.value) * Math.sin(angle_range.value/180*Math.PI) * scale_k)
-    const y = Number(main_segment.getAttribute('y1')) - (Number(speed_range.value) * Math.cos(angle_range.value/180*Math.PI) * scale_k)
+    const x = Number(main_segment.getAttribute('x1')) + (Number(speed_range.value) * Math.sin(rad(angle_range.value)) * scale_k)
+    const y = Number(main_segment.getAttribute('y1')) - (Number(speed_range.value) * Math.cos(rad(angle_range.value)) * scale_k)
     main_segment.setAttribute('x2', x)
     main_segment.setAttribute('y2', y)
     x_segment.setAttribute('x2', x)
@@ -86,8 +90,8 @@ function lancia(t){
 
 launch.addEventListener('click',()=>{
     lastT=0
-    x_speed=Number(speed_range.value)*Math.cos(angle_range.value*Math.PI/180)
-    y_speed=-Number(speed_range.value)*Math.sin(angle_range.value*Math.PI/180)
+    x_speed=Number(speed_range.value)*Math.cos(rad(angle_range.value))
+    y_speed=-Number(speed_range.value)*Math.sin(rad(angle_range.value))
     y_acc=-0.981*Number(weight_range.value)
     requestAnimationFrame(lancia)
 })
